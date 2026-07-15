@@ -11,7 +11,6 @@ This repository contains an exploratory data analysis and statistical study of I
 - **Reports**:
   - `Himanshu_Gahalyan_Indian_election_statistics_project_repor.pdf.pdf`: Detailed project report summarizing the methodologies and insights.
   - `Project-Submission-Indian-Elections.pdf`: Final project submission document.
-- **Visuals**: Miscellaneous screenshots capturing key insights or execution states from the notebook.
 
 ## Key Objectives
 - Perform comprehensive data cleaning and preprocessing on large-scale Indian election datasets.
