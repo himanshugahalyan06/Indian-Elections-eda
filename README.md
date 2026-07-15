@@ -10,7 +10,6 @@ This repository contains an exploratory data analysis and statistical study of I
   - `ind-vidhan-sabha.csv`: Dataset containing historical election data for the Vidhan Sabha (State Legislative Assemblies).
 - **Reports**:
   - `Himanshu_Gahalyan_Indian_election_statistics_project_repor.pdf.pdf`: Detailed project report summarizing the methodologies and insights.
-  - `Project-Submission-Indian-Elections.pdf`: Final project submission document.
 
 ## Key Objectives
 - Perform comprehensive data cleaning and preprocessing on large-scale Indian election datasets.
